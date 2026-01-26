@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mr. Fiction | Premium Streetwear</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="logo">
+    <img src="logo.jpg">
+    <span>MR. FICTION</span>
+  </div>
+  <div class="nav-links">
+    <a href="#">Shop</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+    <button onclick="openCart()">Cart (<span id="cart-count">0</span>)</button>
+  </div>
+</nav>
+
+<section class="hero">
+  <h1>BUILT DIFFERENT</h1>
+  <p>220+ GSM Heavyweight Cotton. Crafted in Dhaka.</p>
+  <button onclick="scrollToShop()">Shop Now</button>
+</section>
+
+<section class="shop" id="shop">
+
+  <div class="product">
+    <img src="product1.jpg">
+    <h3>Black Heavyweight Tee</h3>
+    <p>৳1,290</p>
+    <button onclick="addToCart('Black Heavyweight Tee',1290)">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="product2.jpg">
+    <h3>White Oversized Tee</h3>
+    <p>৳1,290</p>
+    <button onclick="addToCart('White Oversized Tee',1290)">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="product3.jpg">
+    <h3>Olive Statement Tee</h3>
+    <p>৳1,490</p>
+    <button onclick="addToCart('Olive Statement Tee',1490)">Add to Cart</button>
+  </div>
+
+</section>
+
+<div id="cart" class="cart">
+  <h2>Your Cart</h2>
+  <div id="cart-items"></div>
+  <p>Total: ৳<span id="cart-total">0</span></p>
+  <button onclick="checkout()">Checkout via WhatsApp</button>
+  <button onclick="closeCart()">Close</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
